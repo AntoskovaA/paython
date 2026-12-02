@@ -23,6 +23,9 @@ addopts = ["-ra", "--strict-markers"]
 markers = [
     "integration: integration tests",
 ]
+filterwarnings = [
+    "ignore:Using `httpx` with `starlette.testclient` is deprecated",
+]
 
 [tool.coverage.run]
 branch = true
